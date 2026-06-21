@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>华体会 · 内容聚集与主题视角</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #f9f7f5;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            color: #1e1e1e;
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem 5rem;
+        }
+        /* 主视觉区 — 极简留白 + 一个不抢戏的装饰 */
+        .hero {
+            margin-bottom: 3.5rem;
+            position: relative;
+        }
+        .hero::before {
+            content: '';
+            display: block;
+            width: 100%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent 0%, #d4cdc6 20%, #d4cdc6 80%, transparent 100%);
+            margin-bottom: 2.5rem;
+        }
+        .hero h1 {
+            font-size: 2.4rem;
+            font-weight: 430;
+            letter-spacing: -0.01em;
+            color: #1c1816;
+            margin-bottom: 0.75rem;
+        }
+        .hero p {
+            font-size: 1rem;
+            color: #4f4a46;
+            max-width: 600px;
+            margin-bottom: 0.25rem;
+            font-weight: 350;
+        }
+        .hero .sub {
+            font-size: 0.9rem;
+            color: #7b726a;
+        }
+        /* 普通标题层级 */
+        h2 {
+            font-size: 1.4rem;
+            font-weight: 400;
+            letter-spacing: 0.01em;
+            border-bottom: 1px solid #e6dfd8;
+            padding-bottom: 0.4rem;
+            margin: 2.8rem 0 1.2rem 0;
+            color: #2a2622;
+        }
+        h3 {
+            font-size: 1.1rem;
+            font-weight: 450;
+            margin: 1.8rem 0 0.6rem;
+            color: #2f2a25;
+        }
+        p {
+            margin-bottom: 1.2rem;
+            color: #33302c;
+            font-weight: 350;
+        }
+        a {
+            color: #1f3a5f;
+            text-decoration: none;
+            border-bottom: 1px solid #c7d4e0;
+            transition: border-color 0.15s ease, color 0.15s ease;
+        }
+        a:hover {
+            border-bottom-color: #1f3a5f;
+            color: #0b1d31;
+        }
+        /* 卡片网格 — 信息卡片式 */
+        .card-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.4rem;
+            margin: 1.8rem 0 2rem;
+        }
+        .card {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 1.6rem 1.5rem 1.5rem;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.02), 0 8px 20px -8px rgba(60,45,35,0.06);
+            border: 1px solid #ece7e2;
+            transition: box-shadow 0.2s;
+        }
+        .card:hover {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03), 0 12px 28px -8px rgba(60,45,35,0.08);
+        }
+        .card .emoji-badge {
+            display: inline-block;
+            font-size: 1.5rem;
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+        .card h4 {
+            font-weight: 450;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: #1f1c19;
+        }
+        .card p {
+            font-size: 0.9rem;
+            color: #4d4842;
+            margin-bottom: 0;
+        }
+        /* 适合人群 — 横向紧凑卡片 */
+        .audience-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.7rem;
+            margin: 1.2rem 0 1.8rem;
+        }
+        .audience-tag {
+            background: #efebe7;
+            padding: 0.4rem 1.1rem;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            color: #2c2824;
+            letter-spacing: 0.01em;
+            border: 1px solid #e3dbd4;
+        }
+        .faq-summary {
+            margin: 2.5rem 0 1rem;
+            background: #f3efea;
+            padding: 1.4rem 1.6rem;
+            border-radius: 24px;
+            border: 1px solid #e2d9d1;
+        }
+        .faq-summary p {
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+        }
+        .faq-summary strong {
+            font-weight: 470;
+            color: #1f1c18;
+        }
+        .footer-note {
+            margin-top: 3.2rem;
+            padding-top: 1.8rem;
+            border-top: 1px solid #e4ddd6;
+            font-size: 0.85rem;
+            color: #6f655c;
+        }
+        .footer-note a {
+            border-bottom: 1px solid #bfb6ac;
+            color: #3f3933;
+        }
+        @media (max-width: 580px) {
+            .container { padding: 2rem 1.2rem 4rem; }
+            .hero h1 { font-size: 1.9rem; }
+            .card-grid { grid-template-columns: 1fr; gap: 1rem; }
+            .audience-tags { gap: 0.5rem; }
+            .audience-tag { font-size: 0.8rem; padding: 0.3rem 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <h1>从主题出发，<br>理解一个名字背后的内容向度</h1>
+        <p>“华体会”三个字并不自封于定义，它更像一个路标，指向体育、文化、交流与日常参与的交汇地带。</p>
+        <div class="sub">一种不喧哗的叙述，关于内容如何自然生长</div>
+    </div>
+
+    <!-- 用途卡片 — 信息卡片式 -->
+    <h2>用途 · 内容发生的几种场景</h2>
+    <div class="card-grid">
+        <div class="card">
+            <div class="emoji-badge">🏟️</div>
+            <h4>赛事与活动信息</h4>
+            <p>从赛事日程到参与方式，华体会相关的信息场常常围绕真实发生的竞技、展览或社区活动展开。内容不堆叠，只对焦正在进行的瞬间。</p>
+        </div>
+        <div class="card">
+            <div class="emoji-badge">📖</div>
+            <h4>背景阅读与记录</h4>
+            <p>不止于即时资讯，也有长期沉淀的观察笔记、参与者访谈或回顾文章。这些内容构成一种温和的档案，让主题更有纵深感。</p>
+        </div>
+        <div class="card">
+            <div class="emoji-badge">🗣️</div>
+            <h4>讨论与共享话题</h4>
+            <p>在华体会所涉及的领域里，讨论往往从具体体验出发——一场比赛、一次分享、一个规则变化。语言平实，但带着真实的兴趣。</p>
+        </div>
+        <div class="card">
+            <div class="emoji-badge">🔗</div>
+            <h4>资源聚合节点</h4>
+            <p>相关链接、引用来源、延伸阅读被自然地组织起来，不追求大全，而是筛选出值得停留的内容入口。</p>
+        </div>
+    </div>
+
+    <!-- 适合人群 -->
+    <h2>适合哪些人</h2>
+    <div class="audience-tags">
+        <span class="audience-tag">体育观察者</span>
+        <span class="audience-tag">文化内容读者</span>
+        <span class="audience-tag">活动参与者</span>
+        <span class="audience-tag">信息整理爱好者</span>
+        <span class="audience-tag">轻度研究者</span>
+        <span class="audience-tag">偶尔浏览者</span>
+    </div>
+    <p>这里无意划分人群边界，只是倾向为那些对某一主题抱有自然好奇心的人提供一种不压迫的阅读节奏。无论你只是路过，还是打算多停留一会，都能找到恰如其分的片段。</p>
+
+    <!-- 自然链接段落 (嵌入句子) -->
+    <h3>内容背后：华体会的呈现逻辑</h3>
+    <p>如果将主题视为一个不断生长的文本，那么<a href="https://mainapp-hth.com.cn">华体会</a>所代表的更像一种编辑态度：不追求覆盖一切，而是选择那些值得被再次提起的内容。赛事记录、参与心得、背景分析，都被置于同一张桌面上，彼此之间留有呼吸的空间。</p>
+    <p>从某种角度看，这个主题下的内容更像一个图书馆里的小分类——不喧哗，但总有人会沿着标记找过来。而<a href="https://mainapp-hth.com.cn">华体会</a>这个名字，恰好充当了那个标记。</p>
+
+    <!-- FAQ 摘要 -->
+    <div class="faq-summary">
+        <p><strong>❓ 常见疑问 · 摘要</strong></p>
+        <p><strong>华体会具体指的是什么？</strong><br>它被用来概括一系列与体育、文化参与及信息共享相关的主题实践，并非单一平台或机构，而是一个内容聚类的名字。</p>
+        <p><strong>内容更新频率如何？</strong><br>没有固定周期，更强调内容的内在关联。有时连续几篇，有时安静一段时间——完全取决于素材或事件的自然节奏。</p>
+        <p><strong>如何找到更多相关内容？</strong><br>你可以从上面提到的链接出发，顺着页面内的关联索引逐渐探索。这种方式比搜索引擎的随机命中要安静一些。</p>
+    </div>
+
+    <!-- 结尾自然说明 -->
+    <div class="footer-note">
+        <p>这个页面只是从远处画了一个轮廓。如果你想亲自看一看内容本身的样子，<a href="https://mainapp-hth.com.cn">华体会</a>就在那里，等你自己翻开。没有推送，无需注册，只有页面和文字。</p>
+        <p style="margin-top: 1rem; font-size: 0.8rem;">最后一件事：以上所有文字都是为了呈现一种可能性，而非定义。内容本身永远是开放的。</p>
+    </div>
+</div>
+</body>
+</html>
