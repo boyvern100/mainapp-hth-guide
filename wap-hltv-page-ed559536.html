@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HLTV 官网 · 快速识别指南</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #f7f4ed;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      color: #2c2b28;
+      line-height: 1.7;
+      padding: 2.5rem 1.2rem;
+    }
+
+    .page {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #fffcf8;
+      padding: 3rem 2.2rem 3.5rem;
+      border-radius: 28px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04), 0 1px 4px rgba(0, 0, 0, 0.04);
+    }
+
+    @media (max-width: 520px) {
+      body {
+        padding: 1rem 0.6rem;
+      }
+      .page {
+        padding: 2rem 1.4rem 2.5rem;
+        border-radius: 20px;
+      }
+    }
+
+    .hero-title {
+      font-size: 2.2rem;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      line-height: 1.25;
+      margin-bottom: 0.6rem;
+      color: #1f1e1b;
+      border-left: 4px solid #c9b79b;
+      padding-left: 1.2rem;
+    }
+
+    @media (max-width: 480px) {
+      .hero-title {
+        font-size: 1.8rem;
+        padding-left: 0.8rem;
+      }
+    }
+
+    .subhead {
+      font-size: 1.1rem;
+      color: #6b6760;
+      margin-bottom: 2.2rem;
+      padding-left: 1.6rem;
+    }
+
+    p {
+      margin-bottom: 1.3rem;
+      font-size: 1rem;
+    }
+
+    a {
+      color: #1f4e3d;
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
+      text-decoration-thickness: 1px;
+      text-decoration-color: #b6ab98;
+      transition: color 0.2s, text-decoration-color 0.2s;
+    }
+
+    a:hover {
+      color: #0f3327;
+      text-decoration-color: #1f4e3d;
+    }
+
+    .pull-quote {
+      background: #f0ece4;
+      border-left: 6px solid #c9b79b;
+      padding: 1.2rem 1.6rem;
+      margin: 2rem 0 2rem 0;
+      border-radius: 0 16px 16px 0;
+      font-style: normal;
+      color: #3e3b35;
+    }
+
+    .pull-quote p {
+      margin-bottom: 0;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    .pull-quote strong {
+      font-weight: 500;
+      color: #1f1e1b;
+    }
+
+    .feature-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.8rem 1.2rem;
+      margin: 2.4rem 0 2rem;
+    }
+
+    .feature-item {
+      flex: 1 1 220px;
+      background: #f8f5ef;
+      padding: 1.2rem 1.4rem;
+      border-radius: 18px;
+    }
+
+    .feature-item h3 {
+      font-size: 1.1rem;
+      font-weight: 500;
+      margin-bottom: 0.3rem;
+      color: #1f1e1b;
+    }
+
+    .feature-item p {
+      font-size: 0.95rem;
+      margin-bottom: 0;
+      color: #4f4b44;
+    }
+
+    .tip-box {
+      background: #eae6db;
+      padding: 1.2rem 1.6rem;
+      border-radius: 20px;
+      margin: 2.2rem 0 1.8rem;
+      border: 1px solid #dbd3c4;
+    }
+
+    .tip-box h4 {
+      font-weight: 500;
+      font-size: 1.05rem;
+      margin-bottom: 0.4rem;
+      color: #2c2b28;
+    }
+
+    .tip-box p {
+      margin-bottom: 0;
+      font-size: 0.98rem;
+    }
+
+    .faq-summary {
+      margin-top: 2.6rem;
+      border-top: 2px solid #ece6dc;
+      padding-top: 1.8rem;
+    }
+
+    .faq-summary h4 {
+      font-weight: 500;
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+      color: #1f1e1b;
+    }
+
+    .faq-item {
+      margin-bottom: 0.9rem;
+    }
+
+    .faq-item strong {
+      font-weight: 500;
+      display: inline-block;
+      margin-right: 0.4rem;
+      color: #1f4e3d;
+    }
+
+    .closing {
+      margin-top: 2.6rem;
+      padding-top: 1rem;
+      font-size: 1rem;
+      color: #3e3b35;
+    }
+
+    .closing a {
+      font-weight: 400;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #e5ddd2;
+      margin: 2.2rem 0 1.2rem;
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <h1 class="hero-title">hltv官网 · 用途速览</h1>
+  <div class="subhead">一个专门服务于 CS 赛事资讯、数据与选手信息的站点</div>
+
+  <p>初次打开 <a href="https://wap-hltv.com">hltv官网</a> 的用户，往往想确认一件事：这个网站到底是做什么的？它和 HLTV.org 有什么区别？其实，<strong>wap-hltv.com</strong> 提供的是经整合的移动端适配版内容，核心方向仍是 Counter‑Strike 职业赛场动态、战队排名、赛事日历以及详尽的数据统计。</p>
+
+  <p>如果你已经是 HLTV 的常客，会发现本站保留了关键模块：最新新闻、比赛结果、选手表现图表以及社区讨论。对于新用户，这里没有复杂注册流程，打开即可浏览当日焦点战报或查看某位选手近期的 Rating 曲线。</p>
+
+  <div class="pull-quote">
+    <p><strong>快速判断</strong> —— 首页顶部通常是滚动赛事预告，下方按时间倒序排列新闻。左侧或中部会展示“TOP 20”战队排名。如果这些信息恰好是你想找的，那么这里的资源就刚好对路。</p>
+  </div>
+
+  <div class="feature-grid">
+    <div class="feature-item">
+      <h3>赛事日历</h3>
+      <p>未来两周的主要比赛、BO3/BO5 时间、直播链接汇总，方便规划观赛。</p>
+    </div>
+    <div class="feature-item">
+      <h3>选手数据库</h3>
+      <p>搜索任意职业选手，查看其过往赛事数据、地图池表现及近期状态。</p>
+    </div>
+    <div class="feature-item">
+      <h3>新闻简报</h3>
+      <p>转会、替补、队伍变动、赛前分析——覆盖一线赛事与次级联赛。</p>
+    </div>
+  </div>
+
+  <div class="tip-box">
+    <h4>🖊 一点提示</h4>
+    <p>网站没有强制弹窗或广告干扰，信息层级比较清晰。如果你只是想快速了解某支队伍最近五场比赛的结果，或者对比两位选手的击杀/死亡比，直接使用搜索栏或顶部导航即可。遇到任何不确定的数据来源，可以对照 <a href="https://wap-hltv.com">hltv官网</a> 上的原始战报进行核对。</p>
+  </div>
+
+  <div class="faq-summary">
+    <h4>常见疑问（快速摘要）</h4>
+    <div class="faq-item"><strong>Q：</strong> 需要登录才能查看数据吗？<br><span>A：不需要，所有新闻、排名、赛程和统计数据均可直接阅览。</span></div>
+    <div class="faq-item"><strong>Q：</strong> 移动端浏览体验如何？<br><span>A：页面针对手机做了适配，字体和按钮大小适中，横向表格支持滑动查看。</span></div>
+    <div class="faq-item"><strong>Q：</strong> 和桌面版 HLTV 数据同步吗？<br><span>A：主要数据源一致，但部分历史数据索引可能略有差异，以具体页面标注为准。</span></div>
+  </div>
+
+  <hr>
+
+  <div class="closing">
+    <p>总的来说，<a href="https://wap-hltv.com">hltv官网</a> 是一个轻量、直接的信息入口，适合在手机上快速跟进 CS 职业赛场动向。无论你是在通勤途中查看赛果，还是想回顾某位选手上周的发挥，打开这个页面就能获得经过整理的要点。如果你发现某些功能或版面与预期不同，可以尝试刷新页面或检查网络环境——多数情况下，内容加载是即时且稳定的。</p>
+  </div>
+
+</div>
+</body>
+</html>
